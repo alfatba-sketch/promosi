@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pijat Capek Magelang - Layanan Pijat Panggil ke Rumah (Khusus Pria)</title>
+    <meta name="description" content="Pijat panggil ke rumah untuk pria di Magelang.">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Bricolage+Grotesque:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        project: {
+                            color1: '#000000',
+                            color2: '#FFB050',
+                            color3: '#00000080',
+                            bg: '#FFFACD',
+                            cardBg: '#FEF7B9',
+                            cardBgOrange: '#FFCB8E',
+                            accent: '#25D366'
+                        }
+                    },
+                    fontFamily: {
+                        title: ['Montserrat', 'sans-serif'],
+                        content: ['Bricolage Grotesque', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            background:#ffffff;
+            font-family:'Bricolage Grotesque',sans-serif;
+            display:flex;
+            justify-content:center;
+        }
+
+        .landing-page{
+            width:1080px;
+            max-width:100%;
+            overflow-x:hidden;
+        }
+
+        html{
+            scroll-behavior:smooth;
+        }
+    </style>
+</head>
+<body>
+
+<div class="landing-page">
+
+    <!-- SECTION 1 -->
+    <section class="bg-project-bg min-h-[1080px] flex flex-col items-center justify-center py-24 px-16 relative" style="background-color:#FFFACD;">
+
+        <div class="flex flex-col items-center text-center z-10 w-full max-w-[920px] gap-8 mb-16">
+
+            <div class="bg-project-color2 text-project-color1 font-content font-bold text-xl py-2 px-6 rounded-full uppercase tracking-wider mb-4 shadow-sm">
+                Khusus Pria
+            </div>
+
+            <h1 class="font-title font-extrabold text-[64px] leading-[1.15] text-project-color1 tracking-tight uppercase">
+                Pijat Capek Magelang
+            </h1>
+
+            <p class="font-content font-normal text-[24px] text-project-color1 max-w-[800px] leading-snug">
+                Pijat panggil ke rumah untuk pria — pegal hilang, badan enteng, tanpa ribet keluar.
+            </p>
+        </div>
+
+        <!-- HERO IMAGE -->
+        <div class="relative mb-16">
+
+            <!-- Hiasan -->
+            <div class="absolute -top-6 -left-6 w-32 h-32 bg-orange-300 rounded-full blur-3xl opacity-40"></div>
+            <div class="absolute -bottom-6 -right-6 w-40 h-40 bg-yellow-200 rounded-full blur-3xl opacity-40"></div>
+
+            <!-- Box -->
+            <div class="w-[900px] p-5 bg-white rounded-[40px] shadow-2xl border border-orange-100 relative z-10">
+
+                <div class="absolute top-5 left-5 bg-project-color2 text-black px-5 py-2 rounded-full font-bold text-sm shadow-md z-20">
+                    Relax Premium
+                </div>
+
+                <img src="https://ai-ppt-1311181695.cos.na-siliconvalley.myqcloud.com/user_348508/project_1334144/99/496f5c258f.jpg"
+                    alt="Hero"
+                    class="w-full h-[620px] object-cover rounded-3xl">
+            </div>
+        </div>
+
+        <!-- BUTTON -->
+        <div class="flex flex-col items-center gap-4 z-10">
+
+            <a href="https://wa.me/6285165854226"
+                target="_blank"
+                class="bg-project-accent hover:bg-green-600 text-white font-title font-bold text-[24px] py-5 px-10 rounded-full shadow-lg flex items-center gap-4 transition-colors duration-300">
+
+                <i class="fab fa-whatsapp text-[32px]"></i>
+                Booking via WhatsApp
+            </a>
+
+            <p class="font-content text-[16px] text-project-color3 italic">
+                Klik = chat otomatis terbuka
+            </p>
+        </div>
+    </section>
+
+    <!-- SECTION 2 -->
+    <section class="bg-white py-24 px-20 flex flex-col items-center">
+
+        <div class="w-full text-center mb-20">
+            <h2 class="font-title text-[56px] font-extrabold text-project-color1 leading-tight tracking-tight">
+                Kenapa Banyak Pria Pilih Pijat Capek?
+            </h2>
+        </div>
+
+        <!-- KEUNGGULAN -->
+        <div class="w-full mb-24">
+
+            <div class="grid grid-cols-2 gap-x-16 gap-y-12">
+
+                <div class="flex items-start gap-6">
+                    <div class="w-16 h-16 flex items-center justify-center text-project-color2 text-3xl">
+                        <i class="fa-solid fa-house-chimney"></i>
+                    </div>
+
+                    <div>
+                        <h3 class="font-content text-[22px] font-bold text-project-color1 mb-2">
+                            Home Service
+                        </h3>
+
+                        <p class="font-content text-[18px] text-project-color1">
+                            Kami datang langsung ke rumah Anda.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex items-start gap-6">
+                    <div class="w-16 h-16 flex items-center justify-center text-project-color2 text-3xl">
+                        <i class="fa-solid fa-wallet"></i>
+                    </div>
+
+                    <div>
+                        <h3 class="font-content text-[22px] font-bold text-project-color1 mb-2">
+                            Harga Bersahabat
+                        </h3>
+
+                        <p class="font-content text-[18px] text-project-color1">
+                            Harga nyaman dengan kualitas maksimal.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex items-start gap-6">
+                    <div class="w-16 h-16 flex items-center justify-center text-project-color2 text-3xl">
+                        <i class="fa-solid fa-user-tie"></i>
+                    </div>
+
+                    <div>
+                        <h3 class="font-content text-[22px] font-bold text-project-color1 mb-2">
+                            Terapis Profesional
+                        </h3>
+
+                        <p class="font-content text-[18px] text-project-color1">
+                            Berpengalaman dan ramah.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex items-start gap-6">
+                    <div class="w-16 h-16 flex items-center justify-center text-project-color2 text-3xl">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+
+                    <div>
+                        <h3 class="font-content text-[22px] font-bold text-project-color1 mb-2">
+                            Jadwal Fleksibel
+                        </h3>
+
+                        <p class="font-content text-[18px] text-project-color1">
+                            Bisa booking sesuai waktu Anda.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- LAYANAN -->
+        <div class="w-full flex justify-between gap-12 mb-16">
+
+            <div class="w-[440px] bg-project-cardBgOrange rounded-2xl p-10 shadow-sm relative">
+
+                <div class="absolute -top-4 -right-4 bg-project-color1 text-white px-4 py-2 rounded-full text-sm font-bold">
+                    Khusus Pria
+                </div>
+
+                <h3 class="font-content text-[26px] font-bold text-project-color1 mb-4">
+                    Urut Tradisional
+                </h3>
+
+                <p class="font-content text-[20px] text-project-color1">
+                    Membantu mengurangi pegal dan capek.
+                </p>
+            </div>
+
+            <div class="w-[440px] bg-project-cardBg rounded-2xl p-10 shadow-sm relative">
+
+                <div class="absolute -top-4 -right-4 bg-project-color1 text-white px-4 py-2 rounded-full text-sm font-bold">
+                    Khusus Pria
+                </div>
+
+                <h3 class="font-content text-[26px] font-bold text-project-color1 mb-4">
+                    Pijat Refleksi
+                </h3>
+
+                <p class="font-content text-[20px] text-project-color1">
+                    Membantu tubuh lebih rileks dan segar.
+                </p>
+            </div>
+        </div>
+
+        <!-- IMAGE -->
+        <div class="relative mb-16">
+
+            <div class="absolute -top-5 right-10 w-24 h-24 bg-orange-200 rounded-full blur-2xl opacity-50"></div>
+            <div class="absolute bottom-0 left-10 w-28 h-28 bg-yellow-100 rounded-full blur-2xl opacity-50"></div>
+
+            <div class="w-[900px] p-5 bg-white rounded-[40px] shadow-xl border border-orange-100 relative z-10">
+
+                <img src="https://ai-ppt-1311181695.cos.na-siliconvalley.myqcloud.com/user_348508/project_1334144/99/496f5c258f.jpg"
+                    alt="Massage"
+                    class="w-full h-[620px] object-cover rounded-3xl">
+            </div>
+        </div>
+
+        <a href="https://wa.me/6285165854226"
+            target="_blank"
+            class="inline-flex items-center gap-4 bg-[#25D366] text-white font-title font-bold text-[24px] px-10 py-5 rounded-full shadow-xl hover:bg-[#128C7E] transition-colors duration-300">
+
+            <i class="fa-brands fa-whatsapp text-[32px]"></i>
+            Booking via WhatsApp
+        </a>
+
+    </section>
+
+    <!-- SECTION 3 -->
+    <section class="py-24 px-20 text-center" style="background:linear-gradient(to bottom,#ffffff,#fff5e6);">
+
+        <h2 class="font-title text-[56px] font-extrabold text-project-color1 mb-10">
+            Booking Cepat
+        </h2>
+
+        <p class="font-content text-[22px] font-bold text-project-color1 mb-4">
+            Melayani Magelang dan sekitarnya
+        </p>
+
+        <p class="font-content text-[18px] text-project-color3 mb-16">
+            Hubungi admin untuk konfirmasi lokasi.
+        </p>
+
+        <a href="https://wa.me/6285165854226"
+            target="_blank"
+            class="inline-flex items-center gap-4 bg-[#25D366] text-white font-title font-bold text-[22px] px-10 py-5 rounded-full shadow-lg hover:bg-[#128C7E] transition-colors duration-300">
+
+            <i class="fa-brands fa-whatsapp text-[30px]"></i>
+            Chat WhatsApp
+        </a>
+
+    </section>
+
+    <!-- SECTION 4 -->
+    <section class="min-h-[800px] flex flex-col items-center justify-center px-16 py-24 text-center"
+        style="background-color:#FFFACD;">
+
+        <h1 class="font-title text-[72px] font-extrabold text-project-color1 mb-10">
+            Capek? Urut Aja di Rumah.
+        </h1>
+
+        <p class="font-content text-[24px] text-project-color1 max-w-[850px] mb-16">
+            Booking cepat langsung ke WhatsApp admin.
+        </p>
+
+        <a href="https://wa.me/6285165854226"
+            target="_blank"
+            class="inline-flex items-center gap-4 bg-[#25D366] hover:bg-[#128C7E] text-white font-title text-[24px] font-bold py-5 px-14 rounded-full shadow-lg">
+
+            <i class="fab fa-whatsapp text-[32px]"></i>
+            Chat Sekarang
+        </a>
+
+    </section>
+
+</div>
+
+</body>
+</html>
